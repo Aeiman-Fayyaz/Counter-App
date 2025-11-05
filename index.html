@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real Time Counter App</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- AOS Animation -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Google Font: Roboto -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: linear-gradient(135deg, #E0D9D9, #f7f4f4);
+      color: #432323;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* Glassmorphism & Neumorphism mix */
+    .glass-card {
+      background: rgba(255, 255, 255, 0.65);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      box-shadow:
+        8px 8px 16px rgba(67, 35, 35, 0.2),
+        -8px -8px 16px rgba(255, 255, 255, 0.6);
+      transition: all 0.3s ease;
+    }
+
+    .glass-card:hover {
+      box-shadow:
+        4px 4px 12px rgba(47, 87, 85, 0.25),
+        -4px -4px 12px rgba(255, 255, 255, 0.7);
+    }
+
+    .btn {
+      transition: all 0.25s ease;
+      box-shadow:
+        4px 4px 10px rgba(90, 150, 144, 0.3),
+        -4px -4px 10px rgba(255, 255, 255, 0.8);
+    }
+
+    .btn:active {
+      transform: scale(0.95);
+      box-shadow:
+        inset 3px 3px 6px rgba(67, 35, 35, 0.2),
+        inset -3px -3px 6px rgba(255, 255, 255, 0.8);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="glass-card max-w-md w-[90%] p-10 text-center" data-aos="fade-up" data-aos-duration="1000">
+    <h1 class="text-3xl font-bold mb-2 text-[#2F5755] tracking-wide">Real Time Counter App</h1>
+
+    <div data-aos="zoom-in" data-aos-delay="200">
+      <h2 id="count" class="text-7xl font-extrabold text-[#432323] mb-8 transition-all duration-200">0</h2>
+    </div>
+
+    <div class="flex justify-center gap-8" data-aos="fade-up" data-aos-delay="300">
+      <button id="decrement"
+        class="btn bg-[#E0D9D9] text-[#2F5755] font-bold text-3xl w-14 h-14 rounded-full hover:bg-[#5A9690] hover:text-[#E0D9D9]">
+        -
+      </button>
+      <button id="increment"
+        class="btn bg-[#E0D9D9] text-[#2F5755] font-bold text-3xl w-14 h-14 rounded-full hover:bg-[#5A9690] hover:text-[#E0D9D9]">
+        +
+      </button>
+    </div>
+
+    <p class="mt-10 text-[#2F5755]/70 text-xs italic" data-aos="fade-up" data-aos-delay="400">
+      Developed by <b>Aeiman Fayyaz</b>  with ❤️
+    </p>
+  </div>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>AOS.init();</script>
+  
+  <script type="module" src="./app.js"></script>
+</body>
+
+</html>
